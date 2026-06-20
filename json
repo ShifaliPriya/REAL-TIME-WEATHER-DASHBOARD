@@ -1,0 +1,19 @@
+{
+    "name": "London",
+    "main": {
+        "temp": 22.5,
+        "feels_like": 21.8,
+        "humidity": 65
+    },
+    "wind": {
+        "speed": 4.2
+    },
+    "weather": [
+        {
+            "description": "broken clouds"
+        }
+    ],
+    "sys": {
+        "country": "GB"
+    }
+}
